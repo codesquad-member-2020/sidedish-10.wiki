@@ -1,5 +1,5 @@
 # 반찬가게 10팀 API 문서 (배포 준비 중)
-# 배포는 4/23 16시를 목표로 하고 있습니다.
+## 배포는 4/23 16시를 목표로 하고 있습니다.
 ## 밥찬들 전체 모아보기
 * URL: ```http://추후-공지-예정:8080/develop/baminchan/all```
 
@@ -308,3 +308,12 @@ https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/si
   ]
 }
 ```
+
+## 밥찬 중 든든한밥찬 보기
+* URL: ```http://추후-공지-예정:8080/develop/baminchan/main```
+
+## 밥찬 중 국물요리 보기
+* URL: ```http://추후-공지-예정:8080/develop/baminchan/soup```
+
+## 밥찬 중 밑반찬 보기
+* URL: ```http://추후-공지-예정:8080/develop/baminchan/side```
