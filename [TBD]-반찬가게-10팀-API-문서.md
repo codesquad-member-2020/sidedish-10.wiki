@@ -14,6 +14,7 @@ https://h3rb9c0ugl.execute-api.ap-northeast-2.amazonaws.com/develop/baminchan/si
 * 기존 API와 비교하여 다음의 차이가 있습니다.
 	* ```n_price```와 ```s_price```는 모두 String으로 반환되며, 모두 ```X,XXX원``` 형태로 반환됩니다.
 	* ```n_price```는 null값이 올 수 있습니다. 하지만, ```s_price```는 모든 경우에 String 값이 반환됩니다. (즉, null이 반환되지 않습니다)
+	* ```menu_id```는 든든한반찬, 국물요리, 밑반찬을 구분하는 아이디입니다. 든든한반찬은 ```1```이고, 국물요리가 ```2```이며, 밑반찬은 ```3```입니다.
 ```
 {
   "statusCode": 200,
