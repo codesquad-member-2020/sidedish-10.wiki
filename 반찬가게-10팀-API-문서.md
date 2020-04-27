@@ -180,3 +180,32 @@
 ## 밥찬 중 밑반찬 보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/side```
 * 세부 사항은 든든한밥찬과 동일합니다.
+
+## 밥찬 중 전체 카테고리 정보 보기
+* URL: ```http://13.125.179.178:8080/develop/baminchan/menuinfo```
+* 현재 존재하는 모든 카테고리의 정보를 볼 수 있습니다.
+```
+{
+    "statusCode": 200,
+    "body": [
+        {
+            "menu_id": 1,
+            "eng_name": "main",
+            "title": "메인반찬",
+            "info": "한그릇 뚝딱 메인 요리"
+        },
+        {
+            "menu_id": 2,
+            "eng_name": "soup",
+            "title": "국물요리",
+            "info": "김이 모락모락 국.찌개"
+        },
+        {
+            "menu_id": 3,
+            "eng_name": "side",
+            "title": "밑반찬",
+            "info": "언제 먹어도 든든한 밑반찬"
+        }
+    ]
+}
+```
