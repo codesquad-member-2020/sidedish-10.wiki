@@ -209,3 +209,16 @@
     ]
 }
 ```
+
+### OAuth2 로그인 하기
+* URL: ```http://13.125.179.178:8080/login/github```
+### Response Body
+* 사용자가 깃헙 로그인을 할 수 있는 창으로 연결됩니다.
+* JwtToken은 헤더에 존재하는 쿠키에 담겨서 (Set-Cookie) 반환됩니다.
+```
+Set-Cookie: jwtToken="Token"
+```
+### Request Body
+* 모든 요청은 깃헙 로그인 페이지를 제외하고 jwtToken을 쿠키에 넣어서 보내야만 합니다.
+* 만약 jwtToken을 쿠키에 넣어보내지 않거나 잘못된 jwtToken을 보내는 경우 403 Forbidden 오류를 반환합니다.
+* 현재 jwtToken을 보내지 않아도 모든 링크에서 접속할 수 있도록 되어 있습니다.
