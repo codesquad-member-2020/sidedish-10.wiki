@@ -3,6 +3,7 @@
 * 서버: http://13.125.179.178:8080
 ## 밥찬들 전체 모아보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/all```
+* METHOD: GET
 
 ### RESPONSE BODY
 
@@ -56,6 +57,7 @@
 ## 밥찬 중 든든한밥찬 보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/main```
 * 위의 전체보기(```/develop/baminchan/all```) 과 비교하여 ```"menuId"``` 라는 카테고리 아이디를 추가로 보여줍니다.
+* METHOD: GET
 ```
 {
     "statusCode": 200,
@@ -175,14 +177,17 @@
 
 ## 밥찬 중 국물요리 보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/soup```
+* METHOD: GET
 * 세부 사항은 든든한밥찬과 동일합니다.
 
 ## 밥찬 중 밑반찬 보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/side```
+* METHOD: GET
 * 세부 사항은 든든한밥찬과 동일합니다.
 
 ## 밥찬 중 전체 카테고리 정보 보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/menuinfo```
+* METHOD: GET
 * 현재 존재하는 모든 카테고리의 정보를 볼 수 있습니다.
 ```
 {
@@ -212,6 +217,7 @@
 
 ### OAuth2 로그인 하기
 * URL: ```http://13.125.179.178:8080/login/github```
+* METHOD: GET
 ### Response Body
 * 사용자가 깃헙 로그인을 할 수 있는 창으로 연결됩니다.
 * JwtToken은 헤더에 존재하는 쿠키에 담겨서 (Set-Cookie) 반환됩니다.
