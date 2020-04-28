@@ -185,6 +185,44 @@
 * METHOD: GET
 * 세부 사항은 든든한밥찬과 동일합니다.
 
+### 각각의 밥찬의 세부 사항 보기
+* URL: ```http://13.125.179.178:8080/develop/baminchan/detail/{id}```
+* METHOD: GET
+* 밥찬 요리의 세부 사항을 볼 수 있습니다. 이 때 밥찬 메뉴의 아이디를 명시해야 합니다.
+```
+{
+    "statusCode": 200,
+    "body": {
+        "id": 1,
+        "top_image": "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
+        "product_description": "일본인의 소울푸드! 한국인도 좋아하는 소고기덮밥",
+        "point": "52원",
+        "delivery_info": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [월 · 화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
+        "delivery_fee": "2,500원 (40,000원 이상 구매 시 무료)",
+        "s_price": "7,000원",
+        "n_price": "6,500원",
+        "detail_section": [
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/9c2c53b40a11b79c90549a058c2da4b7.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/70b0c77d3ef5cdd6269588685bbefe43.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/72f1049b047f65f42a267d5bbd1e6204.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/768afd17faa8bf3461b8160ba0aa26bf.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/95816f09d3294641f2e0feacaa739991.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/2450219a4686d9d6d579fc04020929b4.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4971475295545ec336c9479fabb25364.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/a8c434715709fe855f3ea1554ec362b6.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/b2b3d0d2107ab91b16e0eb804cd84bc9.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/c0dd6887c9d9368604fc70d7fc3c4598.jpg"
+        ],
+        "thumb_images": [
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/4cce011a4a352c22cd399a60271b4921.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/6ef14155afc5b47e8c9efd762f7a6096.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/8744504ff3bc315f901dca1f26fe63a1.jpg",
+            "http://public.codesquad.kr/jk/storeapp/data/detail/HBDEF/e30bd6de9340fc05db3cd1d1329b2c56.jpg"
+        ]
+    }
+}
+```
+
 ## 밥찬 중 전체 카테고리 정보 보기
 * URL: ```http://13.125.179.178:8080/develop/baminchan/menuinfo```
 * METHOD: GET
@@ -224,6 +262,7 @@
 ```
 Set-Cookie: jwtToken="Token"
 ```
+
 ### Request Body
 * 모든 요청은 깃헙 로그인 페이지를 제외하고 jwtToken을 쿠키에 넣어서 보내야만 합니다.
 * 만약 jwtToken을 쿠키에 넣어보내지 않거나 잘못된 jwtToken을 보내는 경우 403 Forbidden 오류를 반환합니다.
