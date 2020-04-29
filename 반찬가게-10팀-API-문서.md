@@ -267,3 +267,15 @@ Set-Cookie: jwtToken="Token"
 * 모든 요청은 깃헙 로그인 페이지를 제외하고 jwtToken을 쿠키에 넣어서 보내야만 합니다.
 * 만약 jwtToken을 쿠키에 넣어보내지 않거나 잘못된 jwtToken을 보내는 경우 403 Forbidden 오류를 반환합니다.
 * 현재 jwtToken을 보내지 않아도 모든 링크에서 접속할 수 있도록 되어 있습니다.
+
+## 현재 반찬 아이템의 재고 보기
+URL: http://13.125.179.178/develop/baminchan/order/1
+METHOD: GET
+
+* 하드코딩 된 데이터입니다.
+* 13~17번이 재고가 없습니다(```stock = 0```)
+
+### Response Body
+{
+    "stock": 78
+}
