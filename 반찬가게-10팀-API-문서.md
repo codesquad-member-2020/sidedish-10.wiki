@@ -276,6 +276,8 @@ METHOD: GET
 * 13~17번이 재고가 없습니다(```stock = 0```)
 
 ### Response Body
+```
 {
     "stock": 78
 }
+```
